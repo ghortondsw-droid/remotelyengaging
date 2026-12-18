@@ -686,6 +686,42 @@ footer .logo-text span:last-child{color:var(--gold)}
   .founder-card p.body{margin:0 auto}
   .founder-sec{padding-bottom:54px}
 }
+
+/* Nine Lives — Cat's Guide insights, playful counterweight */
+.nine-sec{background:radial-gradient(680px 400px at 6% 0%,rgba(242,101,34,.24),transparent 60%),radial-gradient(620px 380px at 96% 100%,rgba(46,196,182,.16),transparent 62%),linear-gradient(165deg,#3d1450,#2a0a33);border-bottom:2px solid rgba(233,180,76,.45)}
+.nine-head{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:end;margin-bottom:14px}
+.nine-head .sec-head{margin-bottom:0}
+.cherokee{border:1px solid var(--goldline);background:rgba(255,244,224,.06);padding:24px 26px}
+.cherokee .who{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.55rem;color:var(--gold);line-height:1.2;margin-bottom:8px}
+.cherokee p{color:var(--muted);font-size:.99rem}
+.nine-rows{border-top:2px solid var(--line);margin-top:30px}
+.nine-row{display:grid;grid-template-columns:110px 1fr 1fr;gap:28px;padding:30px 6px;border-bottom:1px solid var(--line);align-items:start}
+.nine-row .life{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;color:var(--magenta-light);padding-top:8px}
+.nine-row:nth-child(2) .life{color:var(--teal-light)}
+.nine-row:nth-child(3) .life{color:#ff9a5c}
+.nine-row:nth-child(4) .life{color:var(--gold)}
+.nine-row:nth-child(5) .life{color:var(--magenta-light)}
+.nine-row h3{font-size:1.9rem;color:var(--cream);margin-bottom:8px}
+.nine-row .insight{color:var(--muted);max-width:32rem}
+.nine-prompt{background:var(--cream);color:var(--ink);padding:20px 22px;box-shadow:0 14px 30px rgba(10,2,14,.4)}
+.nine-prompt .plabel{font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#a4135c;margin-bottom:7px}
+.nine-prompt p{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.24rem;line-height:1.4;color:#4a2c44}
+.nine-prompt button{margin-top:14px;background:none;border:none;padding:6px 0;min-height:40px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:#0f766e;cursor:pointer}
+.nine-prompt button:hover{color:#a4135c;text-decoration:underline}
+.nine-challenge{margin-top:38px;display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;background:linear-gradient(90deg,var(--magenta),var(--orange));padding:30px 34px;box-shadow:var(--shadow)}
+.nine-challenge .days{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:3.4rem;line-height:1;color:var(--cream);white-space:nowrap}
+.nine-challenge .days small{display:block;font-family:"Public Sans",sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-top:6px}
+.nine-challenge h3{font-size:1.7rem;color:var(--cream);margin-bottom:6px}
+.nine-challenge p{color:#ffe9f2;max-width:40rem}
+.nine-challenge .btn{border:1.5px solid var(--cream);color:var(--cream);white-space:nowrap}
+.nine-challenge .btn:hover{background:var(--cream);color:#a4135c}
+@media (max-width:900px){
+  .nine-head{grid-template-columns:1fr;gap:24px}
+  .nine-row{grid-template-columns:1fr;gap:14px;padding:26px 2px}
+  .nine-row .life{padding-top:0}
+  .nine-challenge{grid-template-columns:1fr;gap:18px;padding:28px 24px}
+  .nine-challenge .btn{justify-self:start}
+}
 </style>
 </head>
 <body>
@@ -853,6 +889,58 @@ footer .logo-text span:last-child{color:var(--gold)}
         </article>
       </div>
       <p class="books-note"><strong>Reading is an invitation, never homework.</strong> What you get is a shared language for the things women our age are actually carrying — plus a companion workbook of prompts to write in between circles. Come for the company first; take the books home when a theme won't leave you alone, in the best way.</p>
+    </div>
+  </section>
+
+  <!-- NINE LIVES · CAT'S GUIDE INSIGHTS -->
+  <section class="nine-sec" id="nine-lives">
+    <div class="wrap">
+      <div class="nine-head">
+        <div class="sec-head">
+          <p class="kicker">From <em>The Cat's Guide to Success</em> · Between circles</p>
+          <h2>Nine lives, <span class="serif">and we're not done with this one</span></h2>
+          <p>The <em>Unfinished Things</em> books hold the deep water. These insights — drawn from <em>The Cat's Guide to Success</em> — are the playful counterweight: small, cat-wise practices for the days between circles, when what you need is not another revelation but a nap, a boundary, a laugh, or permission to let something drop. No homework. Try one, ignore the rest, tell the circle how it went.</p>
+        </div>
+        <aside class="cherokee" aria-label="About Cherokee, the muse">
+          <p class="who">Cherokee, muse &amp; supervisor</p>
+          <p>The guide's feline muse, Cherokee, has never once apologized for resting, explained a boundary twice, or stayed in a room that didn't suit her. We are taking notes.</p>
+        </aside>
+      </div>
+      <div class="nine-rows">
+        <article class="nine-row">
+          <p class="life">Life one</p>
+          <div><h3>Rest is not a reward</h3><p class="insight">A cat sleeps in the sunbeam because the sunbeam is there — not because she finished the list first. After years of caring for everyone else, rest without earning it may be the most radical practice on this page.</p></div>
+          <div class="nine-prompt"><p class="plabel">Try between circles</p><p>Where is your sunbeam — and when this week will you sit in it for twenty minutes, doing gloriously nothing?</p><button type="button" data-prompt="Find my sunbeam: twenty minutes of rest I don't have to earn">Take this to quiet time ↓</button></div>
+        </article>
+        <article class="nine-row">
+          <p class="life">Life two</p>
+          <div><h3>Boundaries, like a cat</h3><p class="insight">A cat leaves the lap when she's done. No speech, no guilt, no three-paragraph text afterward. A kind, clear "not this week" protects the energy this chapter deserves — and the people who love you can learn the new shape of yes.</p></div>
+          <div class="nine-prompt"><p class="plabel">Try between circles</p><p>What is one thing you'll decline this week — warmly, briefly, and without over-explaining?</p><button type="button" data-prompt="Practice one kind, brief no — no over-explaining">Take this to quiet time ↓</button></div>
+        </article>
+        <article class="nine-row">
+          <p class="life">Life three</p>
+          <div><h3>The art of letting go</h3><p class="insight">Cats drop the toy the moment it stops being interesting. Some of what we're carrying — an old role, an old grudge, a box that has moved house three times — stopped being ours a while ago. Setting it down is not giving up. It's making room.</p></div>
+          <div class="nine-prompt"><p class="plabel">Try between circles</p><p>What are you still carrying out of habit rather than love — and what would setting it down look like?</p><button type="button" data-prompt="Name one thing I'm carrying out of habit, and set it down">Take this to quiet time ↓</button></div>
+        </article>
+        <article class="nine-row">
+          <p class="life">Life four</p>
+          <div><h3>Play, on purpose</h3><p class="insight">Nobody schedules a cat's joy, and yet it happens daily. Ours may need a calendar invite at first: music while you cook, the ridiculous hat, dancing in the kitchen, calling the friend who makes you snort-laugh. Play is not a distraction from this chapter. It is the chapter, too.</p></div>
+          <div class="nine-prompt"><p class="plabel">Try between circles</p><p>What used to make you laugh until it hurt — and how could a small piece of it happen this week?</p><button type="button" data-prompt="Plan one small, deliberate piece of play this week">Take this to quiet time ↓</button></div>
+        </article>
+        <article class="nine-row">
+          <p class="life">Life five</p>
+          <div><h3>Solitude &amp; company, both</h3><p class="insight">A cat chooses the quiet room <em>and</em> the warm lap — on her own terms, in her own timing. So can you. Alone time that restores you, and company that knows your name: this season gets to have both, without apologizing for either.</p></div>
+          <div class="nine-prompt"><p class="plabel">Try between circles</p><p>This week, what would good solitude look like — and whose company would you genuinely enjoy?</p><button type="button" data-prompt="Choose one hour of good solitude, and one person's company">Take this to quiet time ↓</button></div>
+        </article>
+      </div>
+      <div class="nine-challenge">
+        <p class="days">30<small>days</small></p>
+        <div>
+          <h3>The between-meetings challenge</h3>
+          <p>One small cat-wise practice a day for thirty days — rest, a boundary, a letting-go, a moment of play — shared lightly in the circle, never graded. Miss a day? Cherokee is unbothered. Begin again tomorrow; that's the whole technique.</p>
+        </div>
+        <a class="btn" href="#pilot">Start at the free pilot</a>
+      </div>
     </div>
   </section>
 
@@ -1083,6 +1171,7 @@ footer .logo-text span:last-child{color:var(--gold)}
       <a href="#pilot">Free pilot · Jan 14</a>
       <a href="#season">Your season</a>
       <a href="#books">The books</a>
+      <a href="#nine-lives">Nine Lives</a>
       <a href="#circles">Circles</a>
       <a href="#quiet">Quiet time</a>
       <a href="#founding">Founding offer</a>
@@ -1221,6 +1310,15 @@ footer .logo-text span:last-child{color:var(--gold)}
     nowBox.classList.remove('show');
   });
   render();
+
+  /* Nine Lives prompts -> quiet time intention */
+  Array.prototype.forEach.call(document.querySelectorAll('.nine-prompt button[data-prompt]'), function(btn){
+    btn.addEventListener('click', function(){
+      intentionEl.value = btn.getAttribute('data-prompt');
+      document.getElementById('quiet').scrollIntoView({behavior:'smooth'});
+      setTimeout(function(){ intentionEl.focus({preventScroll:true}); }, 650);
+    });
+  });
 
   /* founding form */
   document.getElementById('timePicks').addEventListener('click', function(e){
